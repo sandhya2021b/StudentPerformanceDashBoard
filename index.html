@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Performance Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Student Performance Dashboard</h1>
+
+  <form id="studentForm">
+    <input type="text" id="name" placeholder="Student Name" required>
+    <input type="text" id="marks" placeholder="Marks (comma separated)" required>
+    <button type="submit" onclick="addStudent()">Add Student</button>
+  </form>
+
+  <h2>All Students</h2>
+  <div id="studentList"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
